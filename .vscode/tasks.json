@@ -1,0 +1,57 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Compilar SIGAC",
+      "type": "process",
+      "command": "powershell",
+      "args": [
+        "-NoProfile",
+        "-ExecutionPolicy",
+        "Bypass",
+        "-Command",
+        "javac -encoding UTF-8 -d out (Get-ChildItem -Recurse src -Filter *.java).FullName"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}"
+      },
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "Ejecutar menú SIGAC",
+      "type": "process",
+      "command": "java",
+      "args": [
+        "-Dfile.encoding=UTF-8",
+        "-cp",
+        "out",
+        "app.Main"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}"
+      },
+      "dependsOn": "Compilar SIGAC",
+      "problemMatcher": []
+    },
+    {
+      "label": "Ejecutar pruebas SIGAC",
+      "type": "process",
+      "command": "java",
+      "args": [
+        "-Dfile.encoding=UTF-8",
+        "-cp",
+        "out",
+        "pruebas.PruebasSIGAC"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}"
+      },
+      "dependsOn": "Compilar SIGAC",
+      "problemMatcher": []
+    }
+  ]
+}

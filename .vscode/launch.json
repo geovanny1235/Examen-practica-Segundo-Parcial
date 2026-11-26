@@ -1,0 +1,31 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "java",
+      "name": "SIGAC-UTA Main",
+      "request": "launch",
+      "mainClass": "app.Main",
+      "classPaths": [
+        "${workspaceFolder}/out"
+      ],
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "vmArgs": "-Dfile.encoding=UTF-8",
+      "preLaunchTask": "Compilar SIGAC"
+    },
+    {
+      "type": "java",
+      "name": "SIGAC-UTA Pruebas",
+      "request": "launch",
+      "mainClass": "pruebas.PruebasSIGAC",
+      "classPaths": [
+        "${workspaceFolder}/out"
+      ],
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "vmArgs": "-Dfile.encoding=UTF-8",
+      "preLaunchTask": "Compilar SIGAC"
+    }
+  ]
+}

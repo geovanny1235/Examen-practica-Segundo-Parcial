@@ -10,21 +10,26 @@
 
 ## Evidencia de commits
 
-Completar la columna *Hash* con los códigos reales que muestra GitHub en la pestaña de commits.
-El repo remoto tiene hasta ahora el commit inicial `280a2b5` (solo `README.md`); los hashes de abajo se completan cuando se suba el código y la evidencia:
+El código, las pruebas y la evidencia se subieron en un único commit sustantivo:
 
 | Hash | Mensaje del commit | Módulo |
 |---|---|---|
-| _(hash)_ | M1/M2: estructuras base (ListaEnlazada, VectorDinamico, Pila, Cola) | M1/M2 |
-| _(hash)_ | M3: ABB con insertar, buscar, eliminar y recorridos | M3 |
-| _(hash)_ | M3: árbol general, modelo Estudiante y OrganizacionAcademica | M3 |
-| _(hash)_ | M4: grafo dinámico con BFS, DFS, no alcanzables y red de laboratorios | M4 |
-| _(hash)_ | M5: red social y recomendación de contactos de segundo grado | M5 |
-| _(hash)_ | M1/M2: GestionEstudiantes (historial LIFO) y solicitudes FIFO | M1/M2 |
-| _(hash)_ | M6: fachada SigacSistema y menú de consola | M6 |
-| _(hash)_ | M6: pruebas automatizadas PruebasSIGAC | M6 |
-| _(hash)_ | Docs: README, matriz de pruebas y contribuciones | Docs |
-| _(hash)_ | Docs: capturas de evidencia | Docs |
+| `4b1c7ad` | Entrega SIGAC-UTA: código, pruebas y evidencia | M1–M6, pruebas y documentación |
+| `f7b8753` | Update author information in README.md | Documentación |
+
+Commits preparatorios: `280a2b5` (README inicial) y `380597a` (carga de `SIGAC-UTA.zip`, eliminado después porque GitHub no descomprime ZIP).
+
+### Contenido incluido en `4b1c7ad`
+
+| Módulo | Archivos |
+|---|---|
+| M1 | `VectorDinamico`, `ListaEnlazada`, `GestionEstudiantes` |
+| M2 | `Pila`, `Cola`, `ServicioSolicitudes`, historial LIFO en `GestionEstudiantes` |
+| M3 | `ABB`, `ArbolGeneral`, `OrganizacionAcademica`, `Estudiante` |
+| M4 | `Grafo`, `RedLaboratorios` |
+| M5 | `RedSocial`, `Recomendacion` |
+| M6 | `SigacSistema`, `Main`, `PruebasSIGAC` |
+| Documentación | `README.md`, `matriz-pruebas.md`, `contribuciones.md` y las 9 capturas |
 
 ## Evidencia gráfica
 

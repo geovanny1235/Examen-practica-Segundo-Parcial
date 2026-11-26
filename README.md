@@ -3,7 +3,7 @@
 Práctica integradora de **Estructura de Datos** (Ingeniería en Software, FISEI – Universidad Técnica de Ambato).
 Proyecto en **Java** sin librerías externas: todas las estructuras (lista, vector, pila, cola, árbol general, ABB y grafo) están implementadas desde cero. No se usa `TreeMap`, `TreeSet` ni librerías de grafos.
 
-**Autor:** Héctor Geovanny Villacis Jiménez (trabajo individual).
+**Autor:** Héctor Geovanny Villacis Jiménez.
 **Usuario de GitHub:** [`geovanny1235`](https://github.com/geovanny1235)
 **Repositorio:** <https://github.com/geovanny1235/Examen-practica-Segundo-Parcial.git>
 
